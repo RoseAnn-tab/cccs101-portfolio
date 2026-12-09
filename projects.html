@@ -31,14 +31,85 @@
       <h1>My Projects</h1>
       <p>This is my first project for CCCS 101.</p>
 
-      <div class="cards-grid">
-        <article class="card">
-          <h3>CCCS 101 Portfolio Website</h3>
-          <p>My first project. I made this website using HTML and CSS.</p>
-          <p><strong>What I did:</strong> I made 6 pages: Home, About, Projects, Domains, Reflections, and Contact.</p>
-          <p><strong>What I learned:</strong> How to make a simple website and how to style it.</p>
-        </article>
-      </div>
+     <div class="cards-grid">
+
+  <article class="card">
+    <h3>1. CCCS 101 Portfolio Website</h3>
+    <p><strong>Source:</strong> Coursework - CCCS 101 | <strong>Type:</strong> Website | <strong>Skill:</strong> HTML, CSS</p>
+    <figure>
+      <img src="assets/images/portfolio-home.png" alt="Screenshot of my portfolio home page" width="600">
+      <figcaption>Figure 1. Home page of my portfolio website.</figcaption>
+    </figure>
+    <p><strong>What I did:</strong> I created 6 pages with a shared navigation, a skip link, and a single stylesheet. I used semantic tags like header, main, section, and footer.</p>
+    <p><strong>What I learned:</strong> I learned how semantic HTML improves accessibility and how one CSS file can style a whole site consistently.</p>
+  </article>
+
+  <article class="card">
+    <h3>2. About Me Page</h3>
+    <p><strong>Source:</strong> Coursework - CCCS 101 | <strong>Type:</strong> Web Page | <strong>Skill:</strong> HTML, Accessibility</p>
+    <figure>
+      <img src="assets/images/about-page.png" alt="Screenshot of my about page" width="600">
+      <figcaption>Figure 2. About page with my background and goals.</figcaption>
+    </figure>
+    <p><strong>What I did:</strong> I wrote my profile in English, added headings in order, and added alt text for my photo.</p>
+    <p><strong>What I learned:</strong> I learned why heading order matters for screen reader users and why alt text is not optional.</p>
+  </article>
+
+  <article class="card">
+    <h3>3. Contact Form Page</h3>
+    <p><strong>Source:</strong> Coursework - CCCS 101 | <strong>Type:</strong> Form | <strong>Skill:</strong> HTML Forms</p>
+    <figure>
+      <img src="assets/images/contact-form.png" alt="Screenshot of my contact form" width="600">
+      <figcaption>Figure 3. Contact form with labels and required fields.</figcaption>
+    </figure>
+    <p><strong>What I did:</strong> I built a form with label elements linked to inputs, required fields, and a clear submit button. I did not collect real personal data.</p>
+    <p><strong>What I learned:</strong> I learned that every input needs a label, and that a form should work with a keyboard alone.</p>
+  </article>
+
+  <article class="card">
+    <h3>4. Domains Research Page</h3>
+    <p><strong>Source:</strong> Coursework - CCCS 101 | <strong>Type:</strong> Research Page | <strong>Skill:</strong> Research, HTML Tables</p>
+    <figure>
+      <img src="assets/images/domains-table.png" alt="Screenshot of my domains table" width="600">
+      <figcaption>Figure 4. Table comparing benefits and risks of computing.</figcaption>
+    </figure>
+    <p><strong>What I did:</strong> I researched computing in two fields, one emerging technology, and one local need. I presented the benefits and risks in a table with a caption.</p>
+    <p><strong>What I learned:</strong> I learned how to cite sources and how to explain a benefit and a risk in a balanced way.</p>
+  </article>
+
+  <article class="card">
+    <h3>5. CSS Design System</h3>
+    <p><strong>Source:</strong> Coursework - CCCS 101 | <strong>Type:</strong> Stylesheet | <strong>Skill:</strong> CSS, Design Tokens</p>
+    <figure>
+      <img src="assets/images/css-tokens.png" alt="Screenshot of my CSS variables" width="600">
+      <figcaption>Figure 5. My CSS variables in :root.</figcaption>
+    </figure>
+    <p><strong>What I did:</strong> I defined colors and spacing once in :root and reused them with var() in my stylesheet. I added focus styles and reduced-motion support.</p>
+    <p><strong>What I learned:</strong> I learned that defining a color once prevents mistakes and makes the design easy to change.</p>
+  </article>
+
+  <article class="card">
+    <h3>6. Site Flowchart and Algorithm</h3>
+    <p><strong>Source:</strong> Coursework - CCCS 101 | <strong>Type:</strong> Planning Artifact | <strong>Skill:</strong> Planning, Logic</p>
+    <figure>
+      <img src="assets/images/site-flowchart.png" alt="Flowchart of my portfolio navigation" width="600">
+      <figcaption>Figure 6. Flowchart of how users move between my 6 pages.</figcaption>
+    </figure>
+    <p><strong>What I did:</strong> I drew a flowchart for navigation and wrote the navigation logic as an algorithm before I coded it.</p>
+    <p><strong>What I learned:</strong> I learned that planning the flow first saves time and prevents broken links.</p>
+    <pre><code>START
+  SHOW Home page
+  IF user selects Projects THEN
+    SHOW projects.html
+  ELSE IF user selects Domains THEN
+    SHOW domains.html
+  ELSE
+    STAY on Home page
+  END IF
+END</code></pre>
+  </article>
+
+</div>
 
       <p><a href="index.html">Back to Home</a></p>
     </section>
