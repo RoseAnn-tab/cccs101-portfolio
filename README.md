@@ -1,9 +1,11 @@
 # CCCS 101 Portfolio - Rose Ann Taburnal
 
 ## Student
-- Name: Rose Ann Taburnal
-- School: Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur
-- Subject: CCCS 101
+**Name:** Rose Ann Taburnal
+**Secton:** BSCS-1A
+**School:** Camarines Sur Polytechnic Colleges, Nabua, Camarines Sur
+**Subject:** CCCS 101
+**GitHub** https://github.com/RoseAnn-tab/cccs101-portfolio
 
 ## Project
 This is my portfolio website for CCCS 101. It shows what I learned about HTML and CSS.
