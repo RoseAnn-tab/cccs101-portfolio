@@ -1,4 +1,14 @@
 /* Rose Ann Taburnal - CCCS 101 Portfolio - Simple Style */
+:root {
+  --color-bg: #ffffff;
+  --color-text: #222222;
+  --color-primary: #1a3a5f;
+  --color-light: #eef4fb;
+  --color-border: #cccccc;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 40px;
+}
 
 * {
   box-sizing: border-box;
@@ -84,9 +94,9 @@ body {
 
 .cards-grid {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 16px;
-  margin: 20px 0 40px 0;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 16px 0 20px 0;
 }
 
 .card {
@@ -114,5 +124,51 @@ a {
 @media (min-width: 700px) {
   .cards-grid {
     grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+/* Focus - for keyboard users */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #1a3a5f;
+  outline-offset: 2px;
+}
+
+/* Images - make them responsive */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.card img{
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+th, td {
+  border: 1px solid #cccccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background: #eef4fb;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+    animation: none !important;
+    transition: none !important;
   }
 }
