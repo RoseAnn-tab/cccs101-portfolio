@@ -1,0 +1,174 @@
+/* Rose Ann Taburnal - CCCS 101 Portfolio - Simple Style */
+:root {
+  --color-bg: #ffffff;
+  --color-text: #222222;
+  --color-primary: #1a3a5f;
+  --color-light: #eef4fb;
+  --color-border: #cccccc;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 40px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #fff;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+  background: #000;
+  color: #fff;
+  padding: 8px 12px;
+}
+
+.site-header {
+  background: #1a3a5f;
+  color: #fff;
+  padding: 12px 0;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a:focus {
+  text-decoration: underline;
+}
+
+.hero-section {
+  background: #eef4fb;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.hero-section h1 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin: 20px 0 40px 0;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  background: #fff;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.site-footer {
+  background: #f2f2f2;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+a {
+  color: #1a3a5f;
+}
+
+@media (min-width: 700px) {
+  .cards-grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+/* Focus - for keyboard users */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #1a3a5f;
+  outline-offset: 2px;
+}
+
+/* Images - make them responsive */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+.card img{
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 16px 0;
+}
+
+th, td {
+  border: 1px solid #cccccc;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background: #eef4fb;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
